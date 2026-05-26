@@ -29881,5 +29881,12 @@
     "author": "Nick Smith",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Academic year planner for teachers — timetable management, lesson tracking, and weekly planning.",
     "repo": "nsderred/teacher-planner-obsidian"
+  },
+  {
+    "id": "git-sync-zen",
+    "name": "Git Sync Zen",
+    "author": "l-wermelinger",
+    "description": "Standalone multi-device git sync that ends merge conflicts: union-merges append-only logs, keeps newest prose with timestamped backups, and ignores per-device workspace state. Works on desktop and mobile via isomorphic-git.",
+    "repo": "l-wermelinger/git-sync-zen"
   }
 ]
